@@ -6,8 +6,7 @@
 <a href="https://sufiyan-cyber-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://tryhackme.com/p/MroXrabbit"><img src="https://img.shields.io/badge/TryHackMe-MroXrabbit-E02B2B?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
 <img src="https://komarev.com/ghpvc/?username=sufiyan-shaikh-git&label=Profile%20views&color=8B5CF6&style=flat-square" alt="Profile views"/>
-Think like an attacker. Defend like an engineer.
-Offensive Security · SOC Operations · VAPT · AI Security
+
 </div>
 
 
@@ -21,7 +20,7 @@ Offensive Security · SOC Operations · VAPT · AI Security
 🎯 TryHackMe
 <div align="center">
 <a href="https://tryhackme.com/p/MroXrabbit">
-  <img src="[https://tryhackme-badges.s3.amazonaws.com/MroXrabbit.png](https://cdn-images.tryhackme.com/user-avatars/6952124c7490d76b5104ac88-1784393024124)" alt="Sufiyan Shaikh TryHackMe badge"/>
+  <img src="https://cdn-images.tryhackme.com/user-avatars/6952124c7490d76b5104ac88-1784393024124" alt="Sufiyan Shaikh TryHackMe badge"/>
 </a>
 <br/>
 Learn in labs. Apply in practice. — hands-on rooms, CTFs and security training.
