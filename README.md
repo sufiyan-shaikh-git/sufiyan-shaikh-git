@@ -12,8 +12,8 @@ Offensive Security · SOC Operations · VAPT · AI Security
 
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git&show_icons=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3&icon_color=8B5CF6&border_color=30363D&count_private=true" width="49%" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com/?user=sufiyan-shaikh-git&theme=dark&background=0D1117&border=30363D&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=E6EDF3&dates=8B949E" width="49%" alt="GitHub streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git&show_icons=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3&icon_color=8B5CF6&border_color=30363D&count_private=true" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=sufiyan-shaikh-git&theme=dark&background=0D1117&border=30363D&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=E6EDF3&dates=8B949E" width="49%" />
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sufiyan-shaikh-git&bg_color=0D1117&color=00F5FF&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true" width="100%" alt="Contribution activity graph"/>
 <img src="https://ghchart.rshah.org/00FF9D/sufiyan-shaikh-git" width="100%" alt="Contribution calendar"/>
 </div>
@@ -21,7 +21,7 @@ Offensive Security · SOC Operations · VAPT · AI Security
 🎯 TryHackMe
 <div align="center">
 <a href="https://tryhackme.com/p/MroXrabbit">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/MroXrabbit.png" alt="Sufiyan Shaikh TryHackMe badge"/>
+  <img src="[https://tryhackme-badges.s3.amazonaws.com/MroXrabbit.png](https://cdn-images.tryhackme.com/user-avatars/6952124c7490d76b5104ac88-1784393024124)" alt="Sufiyan Shaikh TryHackMe badge"/>
 </a>
 <br/>
 Learn in labs. Apply in practice. — hands-on rooms, CTFs and security training.
