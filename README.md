@@ -20,7 +20,7 @@
 🎯 TryHackMe
 <div align="center">
 <a href="https://tryhackme.com/p/MroXrabbit">
-  <img src="https://cdn-images.tryhackme.com/user-avatars/6952124c7490d76b5104ac88-1784393024124" alt="Sufiyan Shaikh TryHackMe badge"/>
+ 
 </a>
 <br/>
 Learn in labs. Apply in practice. — hands-on rooms, CTFs and security training.
