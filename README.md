@@ -9,14 +9,7 @@
 Think like an attacker. Defend like an engineer.
 Offensive Security · SOC Operations · VAPT · AI Security
 </div>
----
-🛡️ Featured Builds
-Project	What it does	Stack
-🤖 CyberCop AI	AI threat & malware detection — phishing links + PE file analysis	`Python` `Flask` `Random Forest`
-🧠 DeepTrace AI	Multimodal digital forensics — deepfake image, video & audio detection	`Python` `PyTorch` `FastAPI` `OpenCV`
-🔐 Quick Crypto X	Fast encryption & cryptography toolkit	`Python` `Cryptography` `Hashing`
-🔭 ShieldScope	Malware analysis workbench for suspicious files	`Malware Analysis` `Threat Analysis`
----
+
 📊 Live GitHub Activity
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git&show_icons=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3&icon_color=8B5CF6&border_color=30363D&count_private=true" width="49%" alt="GitHub stats"/>
