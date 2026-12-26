@@ -11,7 +11,7 @@
 
 
 <div align="center">
-<img src="https://sufiyan-cyber-portfolio.vercel.app/" width="49%" />
+
 <img src="https://streak-stats.demolab.com/?user=sufiyan-shaikh-git&theme=dark&background=0D1117&border=30363D&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=E6EDF3&dates=8B949E" width="49%" />
 
 
