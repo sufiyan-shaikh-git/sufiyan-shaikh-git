@@ -1,187 +1,292 @@
-<!-- =============== HEADER =============== -->
+\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:450000,100:990000&height=200&section=header&text=SUFIYAN%20SHAIKH&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=RED%20TEAM%20%7C%20CYBERSECURITY%20%7C%20AI%20SECURITY&descAlignY=60&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:080808,50:450000,100:990000\&height=200\&section=header\&text=SUFIYAN%20SHAIKH\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=RED%20TEAM%20%7C%20CYBERSECURITY%20%7C%20AI%20SECURITY\&descAlignY=60\&descSize=14)" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:450000,100:990000&height=200&section=header&text=SUFIYAN%20SHAIKH&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=CYBERSECURITY%20%7C%20VAPT%20%7C%20AI%20SECURITY&descAlignY=55&descSize=16" width="100%"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=%3E+Initializing+Red+Team+Environment...;%3E+Cybersecurity+Researcher;%3E+Vulnerability+Assessment+%26+Penetration+Testing;%3E+AI-Powered+Threat+Detection;%3E+Think+Like+an+Attacker.+Defend+Like+a+Professional](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=2500\&pause=900\&color=FF3333\&center=true\&vCenter=true\&width=650\&lines=%3E+Initializing+Red+Team+Environment...;%3E+Cybersecurity+Researcher;%3E+Vulnerability+Assessment+%26+Penetration+Testing;%3E+AI-Powered+Threat+Detection;%3E+Think+Like+an+Attacker.+Defend+Like+a+Professional)." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Cybersecurity+Researcher;Vulnerability+Assessment+%26+Penetration+Testing;AI-Powered+Threat+Detection;Python+Developer+%7C+Security+Enthusiast;Think+Like+an+Attacker.+Defend+Like+a+Professional." />
+\<br/>
 
-<br/>
+\<a href="[https://github.com/sufiyan-shaikh-git](https://github.com/sufiyan-shaikh-git)">
+\<img src="[https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a](https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=red](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge\&logo=linkedin\&logoColor=red)"/>
+\</a>
+\<a href="[https://tryhackme.com/p/MroXrabbit](https://tryhackme.com/p/MroXrabbit)">
+\<img src="[https://img.shields.io/badge/TRYHACKME-000000?style=for-the-badge&logo=tryhackme&logoColor=red](https://img.shields.io/badge/TRYHACKME-000000?style=for-the-badge\&logo=tryhackme\&logoColor=red)"/>
+\</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sufiyan-shaikh-git)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=red)](https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/MroXrabbit)
-
-</div>
+\</div>
 
 ---
 
-## `whoami`
+\<h2>\<code>./whoami\</code>\</h2>
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=1800&pause=500&color=FF5555&multiline=true&repeat=true&width=650&height=140&lines=%24+whoami;%3E+Sufiyan+Shaikh;%3E+Cybersecurity+Researcher;%3E+VAPT+%7C+AI+Security+Developer;%24+cat+profile.txt;%3E+Computer+Science+Graduate;%3E+Pune%2C+India;%3E+Status%3A+Continuously+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=15\&duration=1800\&pause=500\&color=FF5555\&multiline=true\&repeat=true\&width=650\&height=140\&lines=%24+whoami;%3E+Sufiyan+Shaikh;%3E+Cybersecurity+Researcher;%3E+VAPT+%7C+AI+Security+Developer;%24+cat+profile.txt;%3E+Computer+Science+Graduate;%3E+Pune%2C+India;%3E+Status%3A+Continuously+Learning+%26+Building)" />
+
+\</div>
 
 ```bash
 ┌──(sufiyan㉿redteam)-[~]
-└─$ whoami
+└─$ cat /etc/profile
 
-Sufiyan Shaikh
-
-> Cybersecurity Researcher
-> Vulnerability Assessment & Penetration Testing
-> AI Security Developer
-> Python Developer
-
-[+] Location: Pune, Maharashtra, India
-[+] Education: Bachelor of Computer Science
-[+] CGPA: 9.11/10
-[+] Status: Continuously Learning & Building
+[+] Identity       : Sufiyan Shaikh
+[+] Specialization : Cybersecurity & VAPT
+[+] Focus          : AI Security & Threat Analysis
+[+] Education      : B.Sc. Computer Science
+[+] CGPA           : 9.11 / 10
+[+] Location       : Pune, Maharashtra, India
+[+] Environment    : Linux / Kali Linux
+[+] Status         : Learning | Researching | Building
 ```
 
-I am a Computer Science graduate passionate about cybersecurity, vulnerability assessment, network security, threat analysis and AI-powered security solutions.
+> Computer Science graduate passionate about cybersecurity, vulnerability assessment, network security, threat analysis and AI-powered security solutions.
+>
+> I enjoy building security tools, exploring vulnerabilities and developing practical solutions to real-world cybersecurity problems.
 
-I enjoy exploring security technologies, building practical tools and understanding how systems can be secured against real-world threats.
-
-**My philosophy:** Think Like an Attacker. Defend Like a Professional.
-
----
-
-## `./technical-arsenal`
-
-### Cybersecurity & Security Operations
-
-![Nmap](https://img.shields.io/badge/Nmap-CC0000?style=flat-square&logo=linux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-
-### Programming & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-### Operating Systems & Tools
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+**MISSION:** Think Like an Attacker. Defend Like a Professional.
 
 ---
 
-## `./featured-projects`
+\<h2>\<code>./technical-arsenal\</code>\</h2>
 
-### 01. CyberCop AI — Threat Detection System
+\<div align="center">
 
-AI-powered malware detection platform using machine learning and PE file analysis.
+### [01] SECURITY OPERATIONS & VAPT
+
+\<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="40"/>
+
+
+
+
+
+\
+
+
+### [02] PROGRAMMING & DEVELOPMENT
+
+\<img src="[https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi](https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi)" />
+
+### [03] OPERATING SYSTEMS & DATABASES
+
+\<img src="[https://skillicons.dev/icons?i=linux,kali,windows,mysql,mongodb,sqlite,git,github](https://skillicons.dev/icons?i=linux,kali,windows,mysql,mongodb,sqlite,git,github)" />
+
+\</div>
+
+---
+
+\<h2>\<code>./featured-projects\</code>\</h2>
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🔴 01. CYBERCOP AI\</h3>
+
+\<strong>AI-Powered Threat Detection System\</strong>
+
+An intelligent malware detection platform using machine learning and PE file analysis.
+
+**CAPABILITIES**
 
 - Static malware analysis
+- PE file feature extraction
 - Random Forest classification
 - Threat detection and assessment
-- Python, Flask, Scikit-learn, Pandas, PEfile
 
-[VIEW PROJECT →](https://github.com/sufiyan-shaikh-git/CyberCopAI-Threat-Detection-System)
+**TECH STACK**
 
-### 02. Quick Crypto X — Secure File Encryption
 
-Desktop and command-line application for secure file protection.
+
+\
+
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🔴 02. QUICK CRYPTO X\</h3>
+
+\<strong>Secure File Encryption Tool\</strong>
+
+A file protection application supporting modern cryptographic operations.
+
+**CAPABILITIES**
 
 - AES-256-GCM encryption
-- RSA and ECC cryptography
+- RSA & ECC cryptography
 - Digital signatures
 - File integrity verification
-- Python, PySide6, SQLite
 
-[VIEW PROJECT →](https://github.com/sufiyan-shaikh-git/Quick-Crypto-X)
+**TECH STACK**
 
-### 03. ShieldScope — Malware Analysis Workbench
 
-Java-based malware analysis workbench.
+\
+
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🔴 03. SHIELDSCOPE\</h3>
+
+\<strong>Malware Analysis Workbench\</strong>
+
+A Java-based desktop application for structured malware analysis.
+
+**CAPABILITIES**
 
 - Static file inspection
 - Risk scoring
 - Threat assessment
 - MITRE ATT&CK mapping
-- Java 17, Swing, SQLite
 
-### 04. DeepTrace AI — Digital Forensics Suite
+**TECH STACK**
 
-Multimodal deepfake detection platform.
+
+\
+
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🔴 04. DEEPTRACE AI\</h3>
+
+\<strong>Digital Forensics Suite\</strong>
+
+A multimodal deepfake detection platform for digital media analysis.
+
+**CAPABILITIES**
 
 - Image deepfake detection
 - Video analysis
 - Audio analysis
-- PyTorch, OpenCV, Librosa, FastAPI
+- AI-powered media inspection
+
+**TECH STACK**
+
+
+
+\
+
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
 
 ---
 
-## `./professional-experience`
+\<h2>\<code>./professional-experience\</code>\</h2>
 
-**Founder & Director — CyberCop AI**  
-March 2026 – Present
-
-**Cybersecurity Intern — Money Mitra Network**  
-April 2026 – May 2026
-
-- Supported vulnerability scanning and security assessments.
-- Assisted with cybersecurity threat analysis.
-- Participated in risk assessment activities.
-
-**Freelance Technical Trainer**  
-2025 – 2026
+```text
+┌──────────────────────────────────────────────┐
+│             PROFESSIONAL LOG                │
+├──────────────────────────────────────────────┤
+│                                              │
+│  [2026 - PRESENT]                            │
+│  Founder & Director                          │
+│  CyberCop AI                                 │
+│                                              │
+│  [APR 2026 - MAY 2026]                       │
+│  Cybersecurity Intern                        │
+│  Money Mitra Network                         │
+│                                              │
+│  [2025 - 2026]                               │
+│  Freelance Technical Trainer                 │
+│                                              │
+└──────────────────────────────────────────────┘
+```
 
 ---
 
-## `./certifications`
+\<h2>\<code>./certifications\</code>\</h2>
 
-- Cisco Ethical Hacker
-- Cybersecurity Professional Plus — Skillogic
-- Introduction to Cybersecurity — Cisco
-- Linux Unhatched — Cisco
-- DPDP Auditor Bootcamp
-- Certified DPDP DPO Preparation Course
-- DPDP Act 2023 Crash Course
-- LUN4R CTF 2026 Qualifiers
-- SecLeaf Q4 CTF
+\<div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\</div>
+
+**CTF & Security Events**
+
+- LUN4R CTF 2026 Qualifiers — ROOT RIET
+- SecLeaf Q4 CTF — SecLeaf
 - Black Hat India 2026 Official CTF
 
 ---
 
-## `./github-statistics`
+\<h2>\<code>./education\</code>\</h2>
 
-<div align="center">
+```text
+[01] BACHELOR OF COMPUTER SCIENCE
+     Swami Ramanand Teerth Marathwada University
+     2023 - 2026
+     CGPA: 9.11 / 10
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git&show_icons=true&theme=dark&bg_color=000000&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF&border_color=660000&hide_border=false" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufiyan-shaikh-git&layout=compact&theme=dark&bg_color=000000&title_color=FF3333&text_color=FFFFFF&border_color=660000" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sufiyan-shaikh-git&theme=dark&background=000000&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&border=660000" width="70%"/>
-
-</div>
+[02] CYBERSECURITY PROFESSIONAL PLUS
+     Skillogic, Pune
+     July 2026 - October 2026
+```
 
 ---
 
-## `./connect`
+\<h2>\<code>./github-statistics\</code>\</h2>
 
-<div align="center">
+\<div align="center">
 
-**Interested in cybersecurity, security research and collaboration?**
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git&show_icons=true&theme=dark&bg_color=0D1117&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF&border_color=660000](https://github-readme-stats.vercel.app/api?username=sufiyan-shaikh-git\&show_icons=true\&theme=dark\&bg_color=0D1117\&title_color=FF3333\&icon_color=FF3333\&text_color=FFFFFF\&border_color=660000)"/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-red?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sufiyan-shaikh-git&layout=compact&theme=dark&bg_color=0D1117&title_color=FF3333&text_color=FFFFFF&border_color=660000](https://github-readme-stats.vercel.app/api/top-langs/?username=sufiyan-shaikh-git\&layout=compact\&theme=dark\&bg_color=0D1117\&title_color=FF3333\&text_color=FFFFFF\&border_color=660000)"/>
 
-[![GitHub](https://img.shields.io/badge/Follow-GitHub-black?style=for-the-badge&logo=github)](https://github.com/sufiyan-shaikh-git)
+\<br/>\<br/>
 
-[![Email](https://img.shields.io/badge/Contact-Email-red?style=for-the-badge&logo=gmail)](mailto:sufiyan77744@gmail.com)
+\<img width="75%" src="[https://streak-stats.demolab.com?user=sufiyan-shaikh-git&theme=dark&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&border=660000](https://streak-stats.demolab.com?user=sufiyan-shaikh-git\&theme=dark\&background=0D1117\&ring=FF3333\&fire=FF3333\&currStreakLabel=FF3333\&border=660000)"/>
 
-<br/>
+\</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:990000,50:450000,100:000000&height=120&section=footer"/>
+---
+
+\<h2>\<code>./connect\</code>\</h2>
+
+\<div align="center">
+
+**OPEN TO CYBERSECURITY OPPORTUNITIES & COLLABORATIONS**
+
+\<a href="[https://github.com/sufiyan-shaikh-git](https://github.com/sufiyan-shaikh-git)"> \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Repositories-000000?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore_My_Repositories-000000?style=for-the-badge\&logo=github)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a](https://www.linkedin.com/in/sufiyan-shaikh-8b4bba27a)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-990000?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-990000?style=for-the-badge\&logo=linkedin)"/> \</a>
+
+\<a href="mailto\:sufiyan77744\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-000000?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact_Me-000000?style=for-the-badge\&logo=gmail)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=sufiyan-shaikh-git&label=PROFILE+SCANS&color=990000&style=for-the-badge](https://komarev.com/ghpvc/?username=sufiyan-shaikh-git\&label=PROFILE+SCANS\&color=990000\&style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:990000,50:450000,100:080808&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:990000,50:450000,100:080808\&height=120\&section=footer)"/>
+
+### `ACCESS GRANTED // KEEP LEARNING. KEEP BUILDING.`
 
 **THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL.**
 
-</div>
+\</div>
